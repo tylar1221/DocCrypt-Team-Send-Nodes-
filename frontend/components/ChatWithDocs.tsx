@@ -1,9 +1,9 @@
 // import React, { useState, useEffect, useRef } from 'react';
 // import { GoogleGenerativeAI } from "@google/generative-ai";
-// import { 
+// import {
 //   Upload,
-//   MessageSquare, 
-//   Send, 
+//   MessageSquare,
+//   Send,
 //   AlertCircle,
 //   Loader,
 //   Bot,
@@ -13,7 +13,6 @@
 //   Trash2,
 //   Info
 // } from 'lucide-react';
-
 
 // interface FileMetadata {
 //   id: string;
@@ -105,7 +104,7 @@
 //     e.preventDefault();
 //     e.stopPropagation();
 //     setDragActive(false);
-    
+
 //     const droppedFiles = Array.from(e.dataTransfer.files);
 //     handleFiles(droppedFiles);
 //   };
@@ -139,11 +138,11 @@
 
 //   const determineCategory = async (content: string, model: any): Promise<string> => {
 //     try {
-//       const categoryPrompt = `Based on the following text, determine the most appropriate document category. 
+//       const categoryPrompt = `Based on the following text, determine the most appropriate document category.
 //       Categories include: education, personal identity, legal, financial, medical, work, other.
-      
+
 //       Text: ${content}
-      
+
 //       Respond with ONLY the category name in lowercase.`;
 
 //       const categoryResult = await model.generateContent(categoryPrompt);
@@ -307,7 +306,7 @@
 
 //           <div className="p-6 space-y-4 flex-1 overflow-y-auto">
 //             {/* Upload Area */}
-//             <div 
+//             <div
 //               className={`border-2 border-dashed rounded-xl p-6 text-center transition-all duration-200
 //                 ${dragActive ? 'border-emerald-500 bg-emerald-500/10' : 'border-gray-700 hover:border-gray-600'}`}
 //               onDragEnter={handleDrag}
@@ -323,14 +322,14 @@
 //                 onChange={handleFileChange}
 //                 className="hidden"
 //               />
-              
+
 //               <div className="space-y-4">
 //                 <div className="w-12 h-12 rounded-full bg-gray-800 mx-auto flex items-center justify-center">
 //                   <Upload className="w-6 h-6 text-gray-400" />
 //                 </div>
 //                 <div>
 //                   <p className="text-gray-400">Drag and drop your files here or</p>
-//                   <button 
+//                   <button
 //                     onClick={() => fileInputRef.current?.click()}
 //                     className="text-emerald-400 hover:text-emerald-300 transition-colors"
 //                   >
@@ -351,7 +350,7 @@
 //                       <FileText className="w-4 h-4 text-emerald-400" />
 //                       <span className="text-sm truncate">{file.name}</span>
 //                     </div>
-//                     <button 
+//                     <button
 //                       onClick={() => setFiles(files.filter(f => f !== file))}
 //                       className="p-1 hover:bg-gray-700 rounded transition-colors"
 //                     >
@@ -369,7 +368,7 @@
 //               </div>
 //             )}
 
-//             <button 
+//             <button
 //               onClick={processFiles}
 //               disabled={isLoading || files.length === 0}
 //               className="w-full py-2 rounded-lg bg-emerald-500 hover:bg-emerald-600 disabled:opacity-50 disabled:cursor-not-allowed transition-colors flex items-center justify-center space-x-2"
@@ -396,8 +395,8 @@
 //                 {fileMetadata.map(file => {
 //                   const status = STATUS_STYLES[file.processingStatus];
 //                   return (
-//                     <div 
-//                       key={file.id} 
+//                     <div
+//                       key={file.id}
 //                       className={`p-3 rounded-lg ${status.bg} border ${status.border} flex items-center justify-between`}
 //                     >
 //                       <div className="flex items-center space-x-2">
@@ -436,8 +435,8 @@
 //                   className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}
 //                 >
 //                   <div className={`max-w-[80%] rounded-lg p-4 flex space-x-3
-//                     ${msg.role === 'user' 
-//                       ? 'bg-emerald-500/10 border border-emerald-500/20' 
+//                     ${msg.role === 'user'
+//                       ? 'bg-emerald-500/10 border border-emerald-500/20'
 //                       : 'bg-gray-800/50 border border-gray-700'
 //                     }`}
 //                   >
@@ -456,7 +455,7 @@
 
 //           {/* Input */}
 //           <div className="p-4 border-t border-gray-800">
-//             <form 
+//             <form
 //               onSubmit={(e) => {
 //                 e.preventDefault();
 //                 handleChat();
@@ -489,13 +488,12 @@
 //   );
 // }
 
-
 // import React, { useState, useEffect, useRef } from 'react';
 // import { GoogleGenerativeAI } from "@google/generative-ai";
 // import { aptosClient } from "@/utils/aptosClient";
-// import { 
-//   MessageSquare, 
-//   Send, 
+// import {
+//   MessageSquare,
+//   Send,
 //   Bot,
 //   User,
 //   Loader,
@@ -531,7 +529,7 @@
 //   const moduleName = import.meta.env.VITE_APP_MODULE_NAME;
 
 //   const API_KEY = "AIzaSyD6olpfeXKuZiACMF5awOE_HxOI4ifOlZM";
-  
+
 //   useEffect(() => {
 //     fetchDocuments();
 //   }, []);
@@ -596,7 +594,7 @@
 //       const genAI = new GoogleGenerativeAI(API_KEY);
 //       const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
 
-//       const context = documents.map(doc => 
+//       const context = documents.map(doc =>
 //         `Document ID: ${doc.id}
 //          Content Hash: ${doc.content_hash}
 //          Category: ${doc.category || 'Uncategorized'}
@@ -615,7 +613,7 @@
 //       If you can't find relevant information in the documents, please say so.`;
 
 //       const chatResult = await model.generateContent(prompt);
-      
+
 //       const aiMessage: ChatMessage = {
 //         id: `ai-${Date.now()}`,
 //         role: 'ai',
@@ -679,8 +677,8 @@
 //               className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}
 //             >
 //               <div className={`max-w-[80%] rounded-lg p-4 flex space-x-3
-//                 ${msg.role === 'user' 
-//                   ? 'bg-emerald-500/10 border border-emerald-500/20' 
+//                 ${msg.role === 'user'
+//                   ? 'bg-emerald-500/10 border border-emerald-500/20'
 //                   : 'bg-gray-800/50 border border-gray-700'
 //                 }`}
 //               >
@@ -699,7 +697,7 @@
 
 //       {/* Input Area */}
 //       <div className="border-t border-gray-800 p-4">
-//         <form 
+//         <form
 //           onSubmit={(e) => {
 //             e.preventDefault();
 //             handleChat();
@@ -730,20 +728,14 @@
 //   );
 // }
 
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from "react";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 import { aptosClient } from "@/utils/aptosClient";
-import { 
-  MessageSquare, 
-  Send, 
-  Bot,
-  User,
-  Loader,
-} from 'lucide-react';
-import axios from 'axios';
-import { toast, Toaster } from 'react-hot-toast';
-import "@/index.css"
-import { useWallet } from '@aptos-labs/wallet-adapter-react';
+import { MessageSquare, Send, Bot, User, Loader } from "lucide-react";
+import axios from "axios";
+import { toast, Toaster } from "react-hot-toast";
+import "@/index.css";
+import { useWallet } from "@aptos-labs/wallet-adapter-react";
 
 interface Document {
   id: number;
@@ -759,7 +751,7 @@ interface Document {
 
 interface ChatMessage {
   id: string;
-  role: 'user' | 'ai';
+  role: "user" | "ai";
   content: string;
 }
 
@@ -775,7 +767,7 @@ export default function DocumentChat() {
   const [documents, setDocuments] = useState<Document[]>([]);
   const [processedDocs, setProcessedDocs] = useState<ProcessedDocument[]>([]);
   const [chatMessages, setChatMessages] = useState<ChatMessage[]>([]);
-  const [userInput, setUserInput] = useState('');
+  const [userInput, setUserInput] = useState("");
   const [isSending, setIsSending] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
   const [genAI, setGenAI] = useState<any>(null);
@@ -784,14 +776,14 @@ export default function DocumentChat() {
 
   const moduleAddress = import.meta.env.VITE_APP_MODULE_ADDRESS;
   const moduleName = import.meta.env.VITE_APP_MODULE_NAME;
-  const API_KEY = "AIzaSyD6olpfeXKuZiACMF5awOE_HxOI4ifOlZM";
+  const API_KEY = "AIzaSyCDqt-iwGQCRbOCb-wZlVe2--v7sdk2GyI";
 
   // Initialize Gemini AI
   useEffect(() => {
     const ai = new GoogleGenerativeAI(API_KEY);
     setGenAI(ai);
   }, []);
-  
+
   useEffect(() => {
     if (genAI) {
       fetchAndProcessDocuments();
@@ -799,12 +791,12 @@ export default function DocumentChat() {
   }, [genAI]);
 
   useEffect(() => {
-    chatEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+    chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [chatMessages]);
 
   const analyzeDocument = async (content: string | Blob, model: any): Promise<string> => {
     try {
-      let textContent = '';
+      let textContent = "";
       const reader = new FileReader();
       const base64Data = await new Promise<string>((resolve, reject) => {
         reader.readAsDataURL(content as Blob);
@@ -812,40 +804,46 @@ export default function DocumentChat() {
         reader.onerror = reject;
       });
 
-      const base64Content = base64Data.split(',')[1];
+      const base64Content = base64Data.split(",")[1];
       const fileType = (content as Blob).type;
 
-      if (fileType.includes('image')) {
+      if (fileType.includes("image")) {
         const result = await model.generateContent({
-          contents: [{
-            role: 'user',
-            parts: [
-              { text: "Analyze this image and provide a detailed summary of its content, including any visible text, key information, and important details." },
-              { inlineData: { mimeType: fileType, data: base64Content }}
-            ]
-          }]
+          contents: [
+            {
+              role: "user",
+              parts: [
+                {
+                  text: "Analyze this image and provide a detailed summary of its content, including any visible text, key information, and important details.",
+                },
+                { inlineData: { mimeType: fileType, data: base64Content } },
+              ],
+            },
+          ],
         });
         textContent = result.response.text();
       } else {
         const result = await model.generateContent({
-          contents: [{
-            role: 'user',
-            parts: [
-              { text: "Provide a comprehensive summary of this document's content, highlighting key points, important details, and any significant information." },
-              { inlineData: { mimeType: fileType, data: base64Content }}
-            ]
-          }]
+          contents: [
+            {
+              role: "user",
+              parts: [
+                {
+                  text: "Provide a comprehensive summary of this document's content, highlighting key points, important details, and any significant information.",
+                },
+                { inlineData: { mimeType: fileType, data: base64Content } },
+              ],
+            },
+          ],
         });
         textContent = result.response.text();
       }
       return textContent;
     } catch (error) {
-      console.error('Error analyzing document:', error);
-      return 'Error analyzing document content';
+      console.error("Error analyzing document:", error);
+      return "Error analyzing document content";
     }
   };
-
-  
 
   const fetchAndProcessDocuments = async () => {
     setIsLoading(true);
@@ -855,42 +853,43 @@ export default function DocumentChat() {
           function: `${moduleAddress}::${moduleName}::get_all_documents`,
           typeArguments: [],
           functionArguments: [],
-        }
+        },
       });
-  
+
       if (Array.isArray(response) && response.length > 0 && account) {
         // Filter documents created by the connected account
-        const userDocuments = response[0].filter(doc => doc.creator === account.address);
-        
+        const userDocuments = response[0].filter((doc) => doc.creator === account.address);
+
         const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
         const processedDocuments: ProcessedDocument[] = [];
-  
-        for (const doc of userDocuments) {  // Process only user's documents
+
+        for (const doc of userDocuments) {
+          // Process only user's documents
           try {
             // Fetch and analyze document content
             const content = await axios.get(`https://gateway.pinata.cloud/ipfs/${doc.content_hash}`, {
-              responseType: 'blob'
+              responseType: "blob",
             });
-            
+
             const summary = await analyzeDocument(content.data, model);
-            
+
             // Get signer information
-            const signerInfo = `Signers: ${doc.signers.join(', ')}\nSignatures Completed: ${doc.signatures.length}/${doc.signers.length}`;
-            
+            const signerInfo = `Signers: ${doc.signers.join(", ")}\nSignatures Completed: ${doc.signatures.length}/${doc.signers.length}`;
+
             processedDocuments.push({
               id: doc.id,
               summary,
               signerInfo,
-              category: doc.category || 'uncategorized',
-              status: doc.is_completed ? 'completed' : 'pending'
+              category: doc.category || "uncategorized",
+              status: doc.is_completed ? "completed" : "pending",
             });
           } catch (error) {
             console.error(`Error processing document ${doc.id}:`, error);
           }
         }
-  
+
         setProcessedDocs(processedDocuments);
-        setDocuments(userDocuments);  // Store only user's documents
+        setDocuments(userDocuments); // Store only user's documents
       }
     } catch (error) {
       console.error("Error fetching documents:", error);
@@ -906,23 +905,26 @@ export default function DocumentChat() {
 
     const userMessage: ChatMessage = {
       id: `user-${Date.now()}`,
-      role: 'user',
-      content: userInput
+      role: "user",
+      content: userInput,
     };
-    setChatMessages(prev => [...prev, userMessage]);
-    setUserInput('');
+    setChatMessages((prev) => [...prev, userMessage]);
+    setUserInput("");
 
     try {
       const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
 
       // Create detailed context with document summaries and signer info
-      const context = processedDocs.map(doc => 
-        `Document ID: ${doc.id}
+      const context = processedDocs
+        .map(
+          (doc) =>
+            `Document ID: ${doc.id}
          Summary: ${doc.summary}
          ${doc.signerInfo}
          Category: ${doc.category}
-         Status: ${doc.status}`
-      ).join('\n\n==========\n\n');
+         Status: ${doc.status}`,
+        )
+        .join("\n\n==========\n\n");
 
       const prompt = `You are an AI assistant with detailed knowledge of these documents:
 
@@ -940,22 +942,22 @@ export default function DocumentChat() {
       Please provide a detailed and accurate response:`;
 
       const chatResult = await model.generateContent(prompt);
-      
+
       const aiMessage: ChatMessage = {
         id: `ai-${Date.now()}`,
-        role: 'ai',
-        content: chatResult.response.text()
+        role: "ai",
+        content: chatResult.response.text(),
       };
 
-      setChatMessages(prev => [...prev, aiMessage]);
+      setChatMessages((prev) => [...prev, aiMessage]);
     } catch (err) {
-      console.error('Chat error:', err);
+      console.error("Chat error:", err);
       const errorMessage: ChatMessage = {
         id: `error-${Date.now()}`,
-        role: 'ai',
-        content: 'Sorry, I encountered an error while processing your request. Please try again.'
+        role: "ai",
+        content: "Sorry, I encountered an error while processing your request. Please try again.",
       };
-      setChatMessages(prev => [...prev, errorMessage]);
+      setChatMessages((prev) => [...prev, errorMessage]);
     } finally {
       setIsSending(false);
     }
@@ -983,9 +985,7 @@ export default function DocumentChat() {
             <h1 className="text-2xl font-bold">Document Assistant</h1>
           </div>
           <div className="flex items-center space-x-4">
-            <div className="text-sm text-gray-400">
-              {documents.length} documents analyzed
-            </div>
+            <div className="text-sm text-gray-400">{documents.length} documents analyzed</div>
             {processedDocs.length > 0 && (
               <div className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs">
                 Ready to assist
@@ -1006,18 +1006,20 @@ export default function DocumentChat() {
             </div>
           </div>
         ) : (
-          chatMessages.map(msg => (
+          chatMessages.map((msg) => (
             <div
               key={msg.id}
-              className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'} animate-in slide-in-from-bottom`}
+              className={`flex ${msg.role === "user" ? "justify-end" : "justify-start"} animate-in slide-in-from-bottom`}
             >
-              <div className={`max-w-[80%] rounded-lg p-4 flex space-x-3
-                ${msg.role === 'user' 
-                  ? 'bg-emerald-500/10 border border-emerald-500/20' 
-                  : 'bg-gray-800/50 border border-gray-700'
+              <div
+                className={`max-w-[80%] rounded-lg p-4 flex space-x-3
+                ${
+                  msg.role === "user"
+                    ? "bg-emerald-500/10 border border-emerald-500/20"
+                    : "bg-gray-800/50 border border-gray-700"
                 }`}
               >
-                {msg.role === 'ai' ? (
+                {msg.role === "ai" ? (
                   <Bot className="w-5 h-5 text-emerald-400 mt-1 flex-shrink-0" />
                 ) : (
                   <User className="w-5 h-5 text-emerald-400 mt-1 flex-shrink-0" />
@@ -1032,7 +1034,7 @@ export default function DocumentChat() {
 
       {/* Input Area */}
       <div className="border-t border-gray-800 p-4">
-        <form 
+        <form
           onSubmit={(e) => {
             e.preventDefault();
             handleChat();
@@ -1051,11 +1053,7 @@ export default function DocumentChat() {
             disabled={isSending || !userInput.trim()}
             className="px-4 py-2 rounded-lg bg-emerald-500 hover:bg-emerald-600 disabled:opacity-50 disabled:cursor-not-allowed transition-colors flex items-center space-x-2"
           >
-            {isSending ? (
-              <Loader className="w-4 h-4 animate-spin" />
-            ) : (
-              <Send className="w-4 h-4" />
-            )}
+            {isSending ? <Loader className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
           </button>
         </form>
       </div>

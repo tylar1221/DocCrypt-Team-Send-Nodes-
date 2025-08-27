@@ -62,12 +62,12 @@
 //           <div className="fixed inset-0">
 //             {/* Base gradient */}
 //             <div className="absolute inset-0 bg-gradient-to-b from-black via-emerald-950/20 to-black" />
-            
+
 //             {/* Radial gradient overlay */}
 //             <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(16,185,129,0.1)_0%,transparent_65%)]" />
-            
+
 //             {/* Animated grain effect */}
-//             <div className="absolute inset-0 opacity-[0.015] 
+//             <div className="absolute inset-0 opacity-[0.015]
 //               [background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj48ZmlsdGVyIGlkPSJhIiB4PSIwIiB5PSIwIj48ZmVUdXJidWxlbmNlIGJhc2VGcmVxdWVuY3k9Ii43NSIgc3RpdGNoVGlsZXM9InN0aXRjaCIgdHlwZT0iZnJhY3RhbE5vaXNlIi8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjMwMCIgaGVpZ2h0PSIzMDAiIGZpbHRlcj0idXJsKCNhKSIgb3BhY2l0eT0iMC4wNSIvPjwvc3ZnPg==)]
 //               animate-grain" />
 
@@ -88,7 +88,7 @@
 //           <div className="relative mb-16 group">
 //             {/* Upper gradient line */}
 //             <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-emerald-500/50 to-transparent" />
-      
+
 //             <motion.div
 //             initial={{ scale: 0.9, opacity: 0 }}
 //             animate={{ scale: 1, opacity: 1 }}
@@ -99,8 +99,8 @@
 //             </h1>
 //             <div className="absolute -inset-x-16 -inset-y-8 bg-gradient-to-r from-emerald-500/0 via-emerald-500/10 to-emerald-500/0 blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
 //             </motion.div>
-        
-//             <motion.div 
+
+//             <motion.div
 //             initial={{ y: 20, opacity: 0 }}
 //             animate={{ y: 0, opacity: 1 }}
 //             transition={{ delay: 0.2 }}
@@ -202,21 +202,21 @@
 //             </div>
 //           </div>
 //           <div className="relative z-10 mt-24">
-//               <motion.footer 
+//               <motion.footer
 //                 initial={{ opacity: 0 }}
 //                 whileInView={{ opacity: 1 }}
 //                 className="relative overflow-hidden"
 //               >
 //                 {/* Gradient line */}
 //                 <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-emerald-500/50 to-transparent" />
-                
+
 //                 {/* Footer content */}
 //                 <div className="max-w-7xl mx-auto px-4 py-12">
 //                   <div className="relative">
 //                     {/* Glow effect */}
 //                     <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1/2 h-32 bg-emerald-500/10 blur-[100px] rounded-full" />
-                    
-//                     <motion.div 
+
+//                     <motion.div
 //                       initial={{ y: 20, opacity: 0 }}
 //                       whileInView={{ y: 0, opacity: 1 }}
 //                       transition={{ delay: 0.2 }}
@@ -226,7 +226,7 @@
 //                       <div className="text-2xl font-light text-emerald-300/80">
 //                         DecryptDocs
 //                       </div>
-                      
+
 //                       {/* Creator info */}
 //                       <div className="text-sm text-emerald-200/60 backdrop-blur-sm px-4 py-2 rounded-full border border-emerald-500/10 bg-black/10">
 //                         made with 💚 by{' '}
@@ -237,7 +237,7 @@
 //                         </span>
 //                         {' '}<span className="text-emerald-300">{'<3'}</span>
 //                       </div>
-                      
+
 //                       {/* Additional branding elements */}
 //                       <div className="flex items-center gap-3 text-emerald-400/30 text-sm pt-2">
 //                         <span>•</span>
@@ -358,12 +358,12 @@
 //           <div className="fixed inset-0" style={{ opacity: Math.min(1, scrollY / 500), transition: 'opacity 0.3s ease-in' }}>
 //             {/* Base gradient */}
 //             <div className="absolute inset-0 bg-gradient-to-b from-black via-emerald-950/20 to-black" />
-            
+
 //             {/* Radial gradient overlay */}
 //             <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(16,185,129,0.1)_0%,transparent_65%)]" />
-            
+
 //             {/* Animated grain effect */}
-//             <div className="absolute inset-0 opacity-[0.015] 
+//             <div className="absolute inset-0 opacity-[0.015]
 //               [background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj48ZmlsdGVyIGlkPSJhIiB4PSIwIiB5PSIwIj48ZmVUdXJidWxlbmNlIGJhc2VGcmVxdWVuY3k9Ii43NSIgc3RpdGNoVGlsZXM9InN0aXRjaCIgdHlwZT0iZnJhY3RhbE5vaXNlIi8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjMwMCIgaGVpZ2h0PSIzMDAiIGZpbHRlcj0idXJsKCNhKSIgb3BhY2l0eT0iMC4wNSIvPjwvc3ZnPg==)]
 //               animate-grain" />
 
@@ -382,7 +382,7 @@
 //               {/* Title with enhanced glow */}
 //               <div className="relative mb-16 group">
 //                 <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-emerald-500/50 to-transparent" />
-          
+
 //                 <motion.div
 //   initial={{ scale: 0.9, opacity: 0 }}
 //   animate={{ scale: 1, opacity: 1 }}
@@ -390,7 +390,7 @@
 // >
 //   {/* Blur gradient background effect */}
 //   <div className="absolute -inset-x-20 -inset-y-10 bg-gradient-to-r from-emerald-600/20 via-emerald-500/30 to-emerald-600/20 blur-3xl opacity-50 group-hover:opacity-75 transition-all duration-500" />
-  
+
 //   {/* Glow effect rings */}
 //   <div className="absolute -inset-x-20 -inset-y-10">
 //     <div className="absolute inset-0 bg-gradient-to-r from-emerald-500/0 via-emerald-500/30 to-emerald-500/0 blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
@@ -405,8 +405,8 @@
 //   {/* Animated glow pulse */}
 //   <div className="absolute -inset-x-16 -inset-y-8 bg-gradient-to-r from-emerald-500/0 via-emerald-500/10 to-emerald-500/0 blur-2xl opacity-0 group-hover:opacity-100 transition-all duration-1000 animate-pulse" />
 // </motion.div>
-            
-//                 <motion.div 
+
+//                 <motion.div
 //                 initial={{ y: 20, opacity: 0 }}
 //                 animate={{ y: 0, opacity: 1 }}
 //                 transition={{ delay: 0.2 }}
@@ -428,7 +428,7 @@
 //                       Search
 //                     </span>
 //                   </div>
-                
+
 //                   <TextGenerateEffect duration={2} filter={false} words={words} />;
 //                 </motion.div>
 
@@ -508,18 +508,18 @@
 //           </div>
 
 //           <div className="relative z-10 mt-24">
-//             <motion.footer 
+//             <motion.footer
 //               initial={{ opacity: 0 }}
 //               whileInView={{ opacity: 1 }}
 //               className="relative overflow-hidden"
 //             >
 //               <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-emerald-500/50 to-transparent" />
-              
+
 //               <div className="max-w-7xl mx-auto px-4 py-12">
 //                 <div className="relative">
 //                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1/2 h-32 bg-emerald-500/10 blur-[100px] rounded-full" />
-                  
-//                   <motion.div 
+
+//                   <motion.div
 //                     initial={{ y: 20, opacity: 0 }}
 //                     whileInView={{ y: 0, opacity: 1 }}
 //                     transition={{ delay: 0.2 }}
@@ -528,7 +528,7 @@
 //                     <div className="text-2xl font-light text-emerald-300/80">
 //                       DecryptDocs
 //                     </div>
-                    
+
 //                     <div className="text-sm text-emerald-200/60 backdrop-blur-sm px-4 py-2 rounded-full border border-emerald-500/10 bg-black/10">
 //                       made with 💚 by{' '}
 //                       <span className="text-emerald-400 font-medium">void main()</span>
@@ -538,7 +538,7 @@
 //                       </span>
 //                       {' '}<span className="text-emerald-300">{'<3'}</span>
 //                     </div>
-                    
+
 //                     <div className="flex items-center gap-3 text-emerald-400/30 text-sm pt-2">
 //                       <span>•</span>
 //                       <span>Secure</span>
@@ -649,23 +649,23 @@
 //           <div className="fixed inset-0">
 //             {/* Vortex Layer */}
 //             <div className="absolute inset-0" style={{ opacity: vortexOpacity, transition: 'opacity 0.3s ease-out' }}>
-//               <Vortex 
-//                 backgroundColor="transparent" 
-//                 rangeY={1500} 
+//               <Vortex
+//                 backgroundColor="transparent"
+//                 rangeY={1500}
 //                 particleCount={80}
-//                 baseHue={140} 
+//                 baseHue={140}
 //                 className="w-full h-full opacity-70"
 //               />
 //             </div>
 
 //             {/* Base gradient background */}
 //             <div className="absolute inset-0 bg-gradient-to-b from-black via-emerald-950/20 to-black" />
-            
+
 //             {/* Enhanced radial gradient overlay */}
 //             <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(16,185,129,0.15)_0%,transparent_70%)]" />
-            
+
 //             {/* Animated grain effect */}
-//             <div className="absolute inset-0 opacity-[0.015] 
+//             <div className="absolute inset-0 opacity-[0.015]
 //               [background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj48ZmlsdGVyIGlkPSJhIiB4PSIwIiB5PSIwIj48ZmVUdXJidWxlbmNlIGJhc2VGcmVxdWVuY3k9Ii43NSIgc3RpdGNoVGlsZXM9InN0aXRjaCIgdHlwZT0iZnJhY3RhbE5vaXNlIi8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjMwMCIgaGVpZ2h0PSIzMDAiIGZpbHRlcj0idXJsKCNhKSIgb3BhY2l0eT0iMC4wNSIvPjwvc3ZnPg==)]
 //               animate-grain" />
 
@@ -691,7 +691,7 @@
 //                 >
 //                   {/* Subtle background glow */}
 //                   <div className="absolute -inset-x-16 -inset-y-8 bg-gradient-to-r from-emerald-600/5 via-emerald-500/10 to-emerald-600/5 blur-2xl opacity-40 group-hover:opacity-60 transition-all duration-700" />
-                  
+
 //                   {/* Refined hover glow */}
 //                   <div className="absolute -inset-x-16 -inset-y-8">
 //                     <div className="absolute inset-0 bg-gradient-to-r from-emerald-500/0 via-emerald-500/15 to-emerald-500/0 blur-xl opacity-0 group-hover:opacity-60 transition-opacity duration-700" />
@@ -703,7 +703,7 @@
 //                   </h1>
 //                 </motion.div>
 
-//                 <motion.div 
+//                 <motion.div
 //                   initial={{ y: 20, opacity: 0 }}
 //                   animate={{ y: 0, opacity: 1 }}
 //                   transition={{ delay: 0.2 }}
@@ -726,10 +726,10 @@
 //                       Search
 //                     </span>
 //                   </div>
-                  
-//                   <TextGenerateEffect 
-//                     duration={2} 
-//                     filter={false} 
+
+//                   <TextGenerateEffect
+//                     duration={2}
+//                     filter={false}
 //                     words={words}
 //                     className="text-2xl tracking-wide font-light"
 //                   />
@@ -811,18 +811,18 @@
 
 //           {/* Footer */}
 //           <div className="relative z-10 mt-24">
-//             <motion.footer 
+//             <motion.footer
 //               initial={{ opacity: 0 }}
 //               whileInView={{ opacity: 1 }}
 //               className="relative overflow-hidden"
 //             >
 //               <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-emerald-500/50 to-transparent" />
-              
+
 //               <div className="max-w-7xl mx-auto px-4 py-12">
 //                 <div className="relative">
 //                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1/2 h-32 bg-emerald-500/10 blur-[100px] rounded-full" />
-                  
-//                   <motion.div 
+
+//                   <motion.div
 //                     initial={{ y: 20, opacity: 0 }}
 //                     whileInView={{ y: 0, opacity: 1 }}
 //                     transition={{ delay: 0.2 }}
@@ -831,7 +831,7 @@
 //                     <div className="text-2xl font-light text-emerald-300/80">
 //                       DocCrypt
 //                     </div>
-                    
+
 //                     <div className="text-sm text-emerald-200/60 backdrop-blur-sm px-4 py-2 rounded-full border border-emerald-500/10 bg-black/10">
 //                       made with 💚 by{' '}
 //                       <span className="text-emerald-400 font-medium">void main()</span>
@@ -841,7 +841,7 @@
 //                       </span>
 //                       {' '}<span className="text-emerald-300">{'<3'}</span>
 //                     </div>
-                    
+
 //                     <div className="flex items-center gap-3 text-emerald-400/30 text-sm pt-2">
 //                       <span>•</span>
 //                       <span>Secure</span>
@@ -876,20 +876,33 @@
 
 // export default App;
 
-import { useState, useEffect } from 'react';
-import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+import { useState, useEffect } from "react";
+import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 import { useWallet } from "@aptos-labs/wallet-adapter-react";
-import { motion } from 'framer-motion';
-import { FileText, Shield, Brain, FolderOpen, PenTool, Lock, Bot, ChevronDown, Share, Search, UserCheck, Mic } from 'lucide-react';
+import { motion } from "framer-motion";
+import {
+  FileText,
+  Shield,
+  Brain,
+  FolderOpen,
+  PenTool,
+  Lock,
+  Bot,
+  ChevronDown,
+  Share,
+  Search,
+  UserCheck,
+  Mic,
+} from "lucide-react";
 import { CardHeader, CardTitle } from "@/components/ui/card";
 import { WalletSelector } from "./components/WalletSelector";
 import ContractManagement from "@/components/ContractManagement";
 import SigningDocument from "@/components/SigningDocument";
 import ChatWithDocs from "@/components/ChatWithDocs";
 import Categorize from "@/components/Categorize";
-import SharedDocs from '@/components/SharedDocs';
-import { Vortex } from './components/ui/vortex';
-import { TextGenerateEffect } from './components/ui/text-generate-effect';
+import SharedDocs from "@/components/SharedDocs";
+import { Vortex } from "./components/ui/vortex";
+import { TextGenerateEffect } from "./components/ui/text-generate-effect";
 
 const features = [
   {
@@ -936,7 +949,7 @@ const features = [
     icon: <Mic className="w-8 h-8" />, // Import Mic from lucide-react
     title: "Voice Commands",
     description: "Control your document management with natural voice interactions and AI assistance",
-  }
+  },
 ];
 
 function App() {
@@ -949,11 +962,11 @@ function App() {
     const handleScroll = () => {
       setScrollY(window.scrollY);
     };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const vortexOpacity = Math.max(0, 1 - (scrollY / 500));
+  const vortexOpacity = Math.max(0, 1 - scrollY / 500);
 
   return (
     <div className="relative min-h-screen bg-[#030712] antialiased overflow-hidden">
@@ -962,26 +975,28 @@ function App() {
           {/* Enhanced Background with Vortex and Gradients */}
           <div className="fixed inset-0">
             {/* Vortex Layer */}
-            <div className="absolute inset-0" style={{ opacity: vortexOpacity, transition: 'opacity 0.3s ease-out' }}>
-              <Vortex 
-                backgroundColor="transparent" 
-                rangeY={1500} 
+            <div className="absolute inset-0" style={{ opacity: vortexOpacity, transition: "opacity 0.3s ease-out" }}>
+              <Vortex
+                backgroundColor="transparent"
+                rangeY={1500}
                 particleCount={80}
-                baseHue={140} 
+                baseHue={140}
                 className="w-full h-full opacity-70"
               />
             </div>
 
             {/* Base gradient background */}
             <div className="absolute inset-0 bg-gradient-to-b from-black via-emerald-950/20 to-black" />
-            
+
             {/* Enhanced radial gradient overlay */}
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(16,185,129,0.15)_0%,transparent_70%)]" />
-            
+
             {/* Animated grain effect */}
-            <div className="absolute inset-0 opacity-[0.015] 
+            <div
+              className="absolute inset-0 opacity-[0.015] 
               [background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj48ZmlsdGVyIGlkPSJhIiB4PSIwIiB5PSIwIj48ZmVUdXJidWxlbmNlIGJhc2VGcmVxdWVuY3k9Ii43NSIgc3RpdGNoVGlsZXM9InN0aXRjaCIgdHlwZT0iZnJhY3RhbE5vaXNlIi8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjMwMCIgaGVpZ2h0PSIzMDAiIGZpbHRlcj0idXJsKCNhKSIgb3BhY2l0eT0iMC4wNSIvPjwvc3ZnPg==)]
-              animate-grain" />
+              animate-grain"
+            />
 
             {/* Enhanced mesh gradient spheres */}
             <div className="absolute -left-1/4 -top-1/4 w-1/2 h-1/2 bg-[radial-gradient(circle,rgba(16,185,129,0.15)_0%,transparent_60%)] blur-2xl" />
@@ -1005,14 +1020,14 @@ function App() {
                 >
                   {/* Subtle background glow */}
                   <div className="absolute -inset-x-16 -inset-y-8 bg-gradient-to-r from-emerald-600/5 via-emerald-500/10 to-emerald-600/5 blur-2xl opacity-40 group-hover:opacity-60 transition-all duration-700" />
-                  
+
                   {/* Title text */}
                   <h1 className="text-5xl md:text-6xl lg:text-8xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-emerald-200 via-emerald-400 to-emerald-200 relative z-10 group-hover:scale-[1.01] transition-transform duration-700">
                     DocCrypt
                   </h1>
                 </motion.div>
 
-                <motion.div 
+                <motion.div
                   initial={{ y: 20, opacity: 0 }}
                   animate={{ y: 0, opacity: 1 }}
                   transition={{ delay: 0.2 }}
@@ -1035,10 +1050,10 @@ function App() {
                       Search
                     </span>
                   </div>
-                  
-                  <TextGenerateEffect 
-                    duration={2} 
-                    filter={false} 
+
+                  <TextGenerateEffect
+                    duration={2}
+                    filter={false}
                     words={words}
                     className="text-lg md:text-2xl tracking-wide font-light px-4 sm:px-0"
                   />
@@ -1071,7 +1086,7 @@ function App() {
                 transition={{
                   duration: 2,
                   repeat: Infinity,
-                  ease: "easeInOut"
+                  ease: "easeInOut",
                 }}
                 className="absolute bottom-8 hidden md:block"
               >
@@ -1087,7 +1102,7 @@ function App() {
                 viewport={{ once: true }}
                 className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"
               >
-                {features.map((feature, index:number) => (
+                {features.map((feature, index: number) => (
                   <motion.div
                     key={index}
                     initial={{ opacity: 0, y: 20 }}
@@ -1102,14 +1117,16 @@ function App() {
                     <div className="relative bg-black/20 backdrop-blur-xl p-6 md:p-8 rounded-xl border border-white/5 shadow-2xl">
                       <motion.div
                         animate={{
-                          rotate: isHovering === index ? 360 : 0
+                          rotate: isHovering === index ? 360 : 0,
                         }}
                         transition={{ duration: 0.5 }}
                         className="text-emerald-400 mb-6"
                       >
                         {feature.icon}
                       </motion.div>
-                      <h3 className="text-lg md:text-xl font-semibold mb-3 md:mb-4 text-emerald-200">{feature.title}</h3>
+                      <h3 className="text-lg md:text-xl font-semibold mb-3 md:mb-4 text-emerald-200">
+                        {feature.title}
+                      </h3>
                       <p className="text-sm md:text-base text-emerald-100/60 font-light">{feature.description}</p>
                     </div>
                   </motion.div>
@@ -1120,37 +1137,29 @@ function App() {
 
           {/* Footer */}
           <div className="relative z-10 mt-16 md:mt-24">
-            <motion.footer 
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              className="relative overflow-hidden"
-            >
+            <motion.footer initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} className="relative overflow-hidden">
               <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-emerald-500/50 to-transparent" />
-              
+
               <div className="max-w-7xl mx-auto px-4 py-8 md:py-12">
                 <div className="relative">
                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1/2 h-32 bg-emerald-500/10 blur-[100px] rounded-full" />
-                  
-                  <motion.div 
+
+                  <motion.div
                     initial={{ y: 20, opacity: 0 }}
                     whileInView={{ y: 0, opacity: 1 }}
                     transition={{ delay: 0.2 }}
                     className="relative flex flex-col items-center justify-center space-y-4"
                   >
-                    <div className="text-xl md:text-2xl font-light text-emerald-300/80">
-                      DocCrypt
-                    </div>
-                    
+                    <div className="text-xl md:text-2xl font-light text-emerald-300/80">DocCrypt</div>
+
                     <div className="text-xs md:text-sm text-emerald-200/60 backdrop-blur-sm px-4 py-2 rounded-full border border-emerald-500/10 bg-black/10">
-                      made with 💚 by{' '}
-                      <span className="text-emerald-400 font-medium">void main()</span>
-                      {' '}at{' '}
+                      made with 💚 by <span className="text-emerald-400 font-medium">Send Nodes</span> at{" "}
                       <span className="bg-gradient-to-r from-emerald-300 to-emerald-400 bg-clip-text text-transparent font-semibold">
-                        UNFOLD 24
-                      </span>
-                      {' '}<span className="text-emerald-300">{'<3'}</span>
+                        25-26
+                      </span>{" "}
+                      <span className="text-emerald-300">{"<3"}</span>
                     </div>
-                    
+
                     <div className="flex flex-wrap items-center justify-center gap-2 md:gap-3 text-emerald-400/30 text-xs md:text-sm pt-2">
                       <span>•</span>
                       <span>Secure</span>
